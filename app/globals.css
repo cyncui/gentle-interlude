@@ -20,6 +20,8 @@
 }
 
 @theme inline {
+  --color-paper: #fbfbfb;
+  --shadow-window: 0 18px 40px -30px rgba(0, 0, 0, 0.45);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);

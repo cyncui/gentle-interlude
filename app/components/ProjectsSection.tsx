@@ -1,3 +1,4 @@
+import clsx from "clsx";
 import Image from "next/image";
 import type { Project } from "@/app/data/projects.types";
 import {
@@ -48,10 +49,10 @@ export function ProjectsSection({
                       alt={image.alt}
                       width={420}
                       height={315}
-                      className={`${projectImageFrame} object-cover`}
+                      className={clsx(projectImageFrame, "object-cover")}
                     />
                   ) : (
-                    <div className={`${projectImageFrame} bg-zinc-100/80`} />
+                    <div className={clsx(projectImageFrame, "bg-zinc-100/80")} />
                   )}
                 </div>
               ))}

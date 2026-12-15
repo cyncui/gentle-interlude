@@ -1,4 +1,5 @@
 "use client";
+import clsx from "clsx";
 
 import { RefObject, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { HeroOverlay } from "./HeroOverlay";
@@ -163,7 +164,7 @@ export function HomePage() {
   ) : null;
 
   return (
-    <div className={`relative min-h-screen overflow-x-hidden ${!hasProjects ? "h-screen overflow-hidden" : ""}`}>
+    <div className={clsx("relative min-h-dvh overflow-x-hidden", !hasProjects ? "h-dvh overflow-hidden" : "")}>
       {!isMobile ? (
         <HeroOverlay
           heroRef={heroRef as RefObject<HTMLDivElement>}

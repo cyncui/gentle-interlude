@@ -21,7 +21,7 @@ export function NotesLayer({
 
   return (
     <div
-      className="relative min-h-0 transition-opacity duration-300 ease-out md:min-h-screen"
+      className="relative min-h-0 transition-opacity duration-300 ease-out md:min-h-dvh"
       style={{
         opacity: notesOpacity,
         pointerEvents: isInteractive ? "auto" : "none",
