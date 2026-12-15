@@ -1,3 +1,4 @@
+import clsx from "clsx";
 import { forwardRef } from "react";
 import { transitionEaseOut } from "@/app/styles/classNames";
 
@@ -12,14 +13,13 @@ export const HeroSection = forwardRef<HTMLDivElement, HeroSectionProps>(
     return (
       <section
         ref={ref}
-        className={`flex flex-col gap-4 max-sm:gap-2 ${transitionEaseOut} ${isCondensed
-            ? "w-full max-w-xl items-start text-left"
-            : "w-full max-w-2xl items-center text-center"
-          }`}
+        className={clsx("flex flex-col gap-4 max-sm:gap-2", transitionEaseOut, isCondensed
+            ? "w-full max-w-xl items-start text-start"
+            : "w-full max-w-2xl items-center text-center")}
       >
         {showExpandedElements ? (
           <h1
-            className={`hidden text-[24px] leading-relaxed sm:block ${transitionEaseOut}`}
+            className={clsx("hidden text-2xl leading-relaxed sm:block", transitionEaseOut)}
           >
             Gentle Interlude Studio
           </h1>
@@ -30,8 +30,7 @@ export const HeroSection = forwardRef<HTMLDivElement, HeroSectionProps>(
           </div>
         ) : null}
         <h2
-          className={`text-zinc-700 ${transitionEaseOut} ${isCondensed ? "w-full text-base" : "text-base sm:text-lg"
-            }`}
+          className={clsx("text-zinc-700", transitionEaseOut, isCondensed ? "w-full text-base" : "text-base sm:text-lg")}
         >
           A versatile early-stage design partner for businesses who want to tell
           a cohesive story. We collaborate with teams at day zero across brand
@@ -39,7 +38,7 @@ export const HeroSection = forwardRef<HTMLDivElement, HeroSectionProps>(
           <br />
           We work in 2 week sprints, ranging from brand identity, MVP launch,
           website design and development, and copywriting. Projects usually range
-          from 2-12 weeks (on average).
+          from 2–12 weeks (on average).
         </h2>
         <a
           href="mailto:contact@gentleinterlude.studio?subject=Project%20Inquiry"

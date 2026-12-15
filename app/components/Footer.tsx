@@ -1,3 +1,4 @@
+import clsx from "clsx";
 import { fontArialNarrow, textZinc500 } from "@/app/styles/classNames";
 
 type FooterProps = {
@@ -9,7 +10,7 @@ export const Footer = ({ email }: FooterProps) => {
 
   return (
     <footer
-      className={`${fontArialNarrow} fixed bottom-0 left-0 right-0 z-40 flex items-center justify-between overflow-hidden border-t border-zinc-200 bg-[#fbfbfb] px-[20px] py-4 text-base ${textZinc500}`}
+      className={clsx(fontArialNarrow, "fixed bottom-0 inset-x-0 z-40 flex items-center justify-between overflow-hidden border-t border-zinc-200 bg-paper px-5 py-4 text-base", textZinc500)}
     >
       <span
         aria-hidden="true"

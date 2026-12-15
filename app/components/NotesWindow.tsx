@@ -1,4 +1,5 @@
 "use client";
+import clsx from "clsx";
 
 import type { KeyboardEvent } from "react";
 import { useEffect, useRef } from "react";
@@ -130,12 +131,12 @@ export function NotesWindow({
       }}
       onDragEnd={handleDragEnd}
       whileTap={{ scale: 0.99 }}
-      className={`absolute left-1/2 top-1/2 z-10 hidden -translate-x-1/2 -translate-y-1/2 select-none rounded-xl ${borderZinc200} bg-[#fbfbfb] shadow-[0_18px_40px_-30px_rgba(0,0,0,0.45)] md:block`}
+      className={clsx("absolute left-1/2 top-1/2 z-10 hidden -translate-x-1/2 -translate-y-1/2 select-none rounded-xl", borderZinc200, "bg-paper shadow-window md:block")}
       style={{ width: 300, height: 250, x, y }}
     >
       <div className="flex h-9 items-center gap-2 rounded-t-xl border-b border-zinc-200 bg-linear-to-b from-white/80 to-white/40 px-3">
         <span
-          className={`ml-2 text-xs font-medium ${textZinc500} ${fontArialNarrow} uppercase`}
+          className={clsx("ms-2 text-xs font-medium", textZinc500, fontArialNarrow, "uppercase")}
         >
           {windowTitle}
         </span>

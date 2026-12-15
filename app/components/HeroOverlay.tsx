@@ -1,3 +1,4 @@
+import clsx from "clsx";
 import type { RefObject } from "react";
 import { HeroSection } from "./HeroSection";
 import { transitionEaseOut } from "../styles/classNames";
@@ -17,9 +18,7 @@ export function HeroOverlay({
 }: HeroOverlayProps) {
   return (
     <div
-      className={`pointer-events-none fixed z-30 ${transitionEaseOut} ${
-        isHeroVisible ? "opacity-100" : "opacity-0"
-      } ${isCondensed ? "left-0 top-0 w-full px-6 pt-8" : "left-1/2 top-1/2"}`}
+      className={clsx("pointer-events-none fixed z-30", transitionEaseOut, isHeroVisible ? "opacity-100" : "opacity-0", isCondensed ? "left-0 top-0 w-full px-6 pt-8" : "left-1/2 top-1/2")}
       style={{
         transform: isCondensed
           ? "none"
